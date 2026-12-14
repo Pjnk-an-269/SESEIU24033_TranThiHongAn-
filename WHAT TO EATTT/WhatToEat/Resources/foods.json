@@ -1,0 +1,3496 @@
+[
+  {
+    "seedKey": "com-ga",
+    "name": "Cơm Gà",
+    "category": "vietnameseRice",
+    "tags": [
+      "Rice",
+      "Balanced",
+      "High Protein"
+    ],
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "description": "Cơm Gà. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "calories": 540,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 34,
+    "estimatedFat": 17,
+    "estimatedCarbs": 62
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Grilled",
+      "Rice",
+      "High Protein",
+      "High Fat",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "com-tam-suon",
+    "calories": 650,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 35,
+    "estimatedFat": 28,
+    "estimatedCarbs": 65,
+    "description": "Cơm Tấm Sườn. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Tấm Sườn"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Rice",
+      "High Protein",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "com-tam-bi-cha",
+    "calories": 620,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 30,
+    "estimatedFat": 24,
+    "estimatedCarbs": 72,
+    "description": "Cơm Tấm Bì Chả. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Tấm Bì Chả"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Fried",
+      "Rice",
+      "High Protein",
+      "High Fat",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "com-ga-xoi-mo",
+    "calories": 690,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 32,
+    "estimatedFat": 31,
+    "estimatedCarbs": 70,
+    "description": "Cơm Gà Xối Mỡ. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Gà Xối Mỡ"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Fried",
+      "Rice",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "com-rang",
+    "calories": 600,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 23,
+    "estimatedFat": 22,
+    "estimatedCarbs": 78,
+    "description": "Cơm Chiên Dương Châu. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Chiên Dương Châu"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Rice",
+      "Vegetables",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-ga-hoi-an",
+    "calories": 530,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 31,
+    "estimatedFat": 15,
+    "estimatedCarbs": 68,
+    "description": "Cơm Gà Hội An. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Gà Hội An"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Grilled",
+      "Rice",
+      "High Protein",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "com-suon-nuong",
+    "calories": 600,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 34,
+    "estimatedFat": 22,
+    "estimatedCarbs": 66,
+    "description": "Cơm Sườn Nướng. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Sườn Nướng"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Rice",
+      "High Protein",
+      "High Fat",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "com-bo-luc-lac",
+    "calories": 650,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 36,
+    "estimatedFat": 25,
+    "estimatedCarbs": 70,
+    "description": "Cơm Bò Lúc Lắc. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Bò Lúc Lắc"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Rice",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-ca-kho-to",
+    "calories": 560,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 32,
+    "estimatedFat": 19,
+    "estimatedCarbs": 65,
+    "description": "Cơm Cá Kho Tộ. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Cá Kho Tộ"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Rice",
+      "High Protein",
+      "High Fat",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "com-thit-kho-trung",
+    "calories": 640,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 30,
+    "estimatedFat": 27,
+    "estimatedCarbs": 70,
+    "description": "Cơm Thịt Kho Trứng. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Thịt Kho Trứng"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Grilled",
+      "Rice",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-ga-nuong",
+    "calories": 560,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 35,
+    "estimatedFat": 17,
+    "estimatedCarbs": 66,
+    "description": "Cơm Gà Nướng. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Gà Nướng"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Seafood",
+      "Rice",
+      "Vegetables",
+      "Low Fat",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-hen",
+    "calories": 460,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 20,
+    "estimatedFat": 10,
+    "estimatedCarbs": 72,
+    "description": "Cơm Hến. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Hến"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Fried",
+      "Seafood",
+      "Rice",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-chien-hai-san",
+    "calories": 580,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 27,
+    "estimatedFat": 19,
+    "estimatedCarbs": 76,
+    "description": "Cơm Chiên Hải Sản. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Chiên Hải Sản"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Fried",
+      "Rice",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-chien-trung",
+    "calories": 540,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 18,
+    "estimatedFat": 17,
+    "estimatedCarbs": 78,
+    "description": "Cơm Chiên Trứng. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Chiên Trứng"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Fried",
+      "Rice",
+      "Spicy",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-chien-kim-chi",
+    "calories": 510,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 19,
+    "estimatedFat": 15,
+    "estimatedCarbs": 74,
+    "description": "Cơm Chiên Kim Chi. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Chiên Kim Chi"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Rice",
+      "High Protein",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "com-ga-hai-nam",
+    "calories": 600,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 34,
+    "estimatedFat": 20,
+    "estimatedCarbs": 70,
+    "description": "Cơm Gà Hải Nam. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Gà Hải Nam"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Rice",
+      "High Protein",
+      "High Fat",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "com-suon-bi",
+    "calories": 640,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 31,
+    "estimatedFat": 25,
+    "estimatedCarbs": 72,
+    "description": "Cơm Sườn Bì. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Sườn Bì"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Rice",
+      "High Protein",
+      "High Fat",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "com-tam-cha-trung",
+    "calories": 610,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 29,
+    "estimatedFat": 25,
+    "estimatedCarbs": 68,
+    "description": "Cơm Tấm Chả Trứng. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Tấm Chả Trứng"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Rice",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-nieu-ca-kho",
+    "calories": 590,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 31,
+    "estimatedFat": 18,
+    "estimatedCarbs": 75,
+    "description": "Cơm Niêu Cá Kho. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Niêu Cá Kho"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Rice",
+      "High Protein",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "com-suon-ram",
+    "calories": 610,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 33,
+    "estimatedFat": 24,
+    "estimatedCarbs": 66,
+    "description": "Cơm Sườn Ram. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Sườn Ram"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Fried",
+      "Rice",
+      "High Protein",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "com-ca-chien",
+    "calories": 600,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 30,
+    "estimatedFat": 24,
+    "estimatedCarbs": 67,
+    "description": "Cơm Cá Chiên. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Cá Chiên"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Rice",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-ga-sot-teriyaki",
+    "calories": 570,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 35,
+    "estimatedFat": 16,
+    "estimatedCarbs": 72,
+    "description": "Cơm Gà Sốt Teriyaki. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Gà Sốt Teriyaki"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Rice",
+      "Vegetables",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-bo-xao",
+    "calories": 580,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 34,
+    "estimatedFat": 18,
+    "estimatedCarbs": 70,
+    "description": "Cơm Bò Xào. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Bò Xào"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Seafood",
+      "Rice",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-tom-rim",
+    "calories": 540,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 29,
+    "estimatedFat": 15,
+    "estimatedCarbs": 73,
+    "description": "Cơm Tôm Rim. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Tôm Rim"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Vegetarian",
+      "Fried",
+      "Rice",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-chien-chay",
+    "calories": 490,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 12,
+    "estimatedFat": 14,
+    "estimatedCarbs": 78,
+    "description": "Cơm Chiên Chay. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Chiên Chay"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Rice",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-ga-xe",
+    "calories": 530,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 33,
+    "estimatedFat": 13,
+    "estimatedCarbs": 70,
+    "description": "Cơm Gà Xé. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Gà Xé"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Grilled",
+      "Rice",
+      "High Protein",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "com-thit-nuong",
+    "calories": 600,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 32,
+    "estimatedFat": 22,
+    "estimatedCarbs": 68,
+    "description": "Cơm Thịt Nướng. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Thịt Nướng"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Grilled",
+      "Seafood",
+      "Rice",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-ca-nuong",
+    "calories": 560,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 34,
+    "estimatedFat": 18,
+    "estimatedCarbs": 66,
+    "description": "Cơm Cá Nướng. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Cá Nướng"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Rice",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-bo-kho",
+    "calories": 590,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 31,
+    "estimatedFat": 20,
+    "estimatedCarbs": 72,
+    "description": "Cơm Bò Kho. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Bò Kho"
+  },
+  {
+    "category": "vietnameseRice",
+    "tags": [
+      "Grilled",
+      "Rice",
+      "High Protein",
+      "High Fat",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "com-suon-cot-let",
+    "calories": 630,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 35,
+    "estimatedFat": 26,
+    "estimatedCarbs": 65,
+    "description": "Cơm Sườn Cốt Lết. A Vietnamese rice plate with a familiar combination of rice and toppings. Portion sizes and preparation vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Sườn Cốt Lết"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Beef",
+      "High Protein"
+    ],
+    "seedKey": "pho-bo",
+    "calories": 450,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 25,
+    "estimatedFat": 12,
+    "estimatedCarbs": 60,
+    "description": "Phở Bò. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Phở Bò"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Chicken",
+      "High Protein",
+      "Low Fat"
+    ],
+    "seedKey": "pho-ga",
+    "calories": 430,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 27,
+    "estimatedFat": 10,
+    "estimatedCarbs": 58,
+    "description": "Phở Gà. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Phở Gà"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Spicy",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "bun-bo-hue",
+    "calories": 570,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 32,
+    "estimatedFat": 20,
+    "estimatedCarbs": 66,
+    "description": "Bún Bò Huế. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Bò Huế"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Seafood",
+      "Vegetables"
+    ],
+    "seedKey": "bun-rieu",
+    "calories": 420,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 23,
+    "estimatedFat": 12,
+    "estimatedCarbs": 56,
+    "description": "Bún Riêu Cua. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Riêu Cua"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "High Protein"
+    ],
+    "seedKey": "bun-moc",
+    "calories": 440,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 25,
+    "estimatedFat": 13,
+    "estimatedCarbs": 57,
+    "description": "Bún Mọc. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Mọc"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "High Protein"
+    ],
+    "seedKey": "hu-tieu",
+    "calories": 480,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 27,
+    "estimatedFat": 14,
+    "estimatedCarbs": 62,
+    "description": "Hủ Tiếu Nam Vang. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Hủ Tiếu Nam Vang"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Seafood",
+      "High Protein"
+    ],
+    "seedKey": "hu-tieu-my-tho",
+    "calories": 450,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 26,
+    "estimatedFat": 12,
+    "estimatedCarbs": 60,
+    "description": "Hủ Tiếu Mỹ Tho. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Hủ Tiếu Mỹ Tho"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Seafood",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "banh-canh-cua",
+    "calories": 500,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 25,
+    "estimatedFat": 15,
+    "estimatedCarbs": 65,
+    "description": "Bánh Canh Cua. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Canh Cua"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Vegetables",
+      "High Protein"
+    ],
+    "seedKey": "mi-quang",
+    "calories": 530,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 30,
+    "estimatedFat": 17,
+    "estimatedCarbs": 64,
+    "description": "Mì Quảng. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Mì Quảng"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Seafood",
+      "High Protein"
+    ],
+    "seedKey": "bun-ca",
+    "calories": 460,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 28,
+    "estimatedFat": 13,
+    "estimatedCarbs": 58,
+    "description": "Bún Cá. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Cá"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "High Protein"
+    ],
+    "seedKey": "bun-mang-vit",
+    "calories": 520,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 30,
+    "estimatedFat": 19,
+    "estimatedCarbs": 58,
+    "description": "Bún Măng Vịt. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Măng Vịt"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Seafood",
+      "Spicy",
+      "Vegetables",
+      "High Protein"
+    ],
+    "seedKey": "lau-thai",
+    "calories": 500,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 35,
+    "estimatedFat": 22,
+    "estimatedCarbs": 40,
+    "description": "Lẩu Thái. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Lẩu Thái"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Seafood",
+      "High Protein"
+    ],
+    "seedKey": "bun-mam",
+    "calories": 560,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 31,
+    "estimatedFat": 22,
+    "estimatedCarbs": 60,
+    "description": "Bún Mắm. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Mắm"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Seafood"
+    ],
+    "seedKey": "bun-oc",
+    "calories": 420,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 22,
+    "estimatedFat": 12,
+    "estimatedCarbs": 57,
+    "description": "Bún Ốc. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Ốc"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Seafood",
+      "High Protein"
+    ],
+    "seedKey": "banh-da-cua",
+    "calories": 490,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 27,
+    "estimatedFat": 14,
+    "estimatedCarbs": 64,
+    "description": "Bánh Đa Cua. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Đa Cua"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Beef",
+      "High Protein"
+    ],
+    "seedKey": "pho-tai",
+    "calories": 460,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 28,
+    "estimatedFat": 13,
+    "estimatedCarbs": 59,
+    "description": "Phở Tái. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Phở Tái"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Beef",
+      "High Protein"
+    ],
+    "seedKey": "pho-bo-kho",
+    "calories": 530,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 30,
+    "estimatedFat": 18,
+    "estimatedCarbs": 63,
+    "description": "Phở Bò Kho. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Phở Bò Kho"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Beef",
+      "High Protein"
+    ],
+    "seedKey": "pho-sot-vang",
+    "calories": 540,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 29,
+    "estimatedFat": 19,
+    "estimatedCarbs": 64,
+    "description": "Phở Sốt Vang. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Phở Sốt Vang"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "High Protein"
+    ],
+    "seedKey": "banh-canh-gio-heo",
+    "calories": 550,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 29,
+    "estimatedFat": 21,
+    "estimatedCarbs": 61,
+    "description": "Bánh Canh Giò Heo. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Canh Giò Heo"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Chicken",
+      "Low Fat"
+    ],
+    "seedKey": "sup-ga",
+    "calories": 300,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 24,
+    "estimatedFat": 10,
+    "estimatedCarbs": 28,
+    "description": "Súp Gà. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Súp Gà"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Seafood",
+      "Low Fat"
+    ],
+    "seedKey": "sup-cua",
+    "calories": 270,
+    "proteinLevel": "medium",
+    "fatLevel": "low",
+    "estimatedProtein": 18,
+    "estimatedFat": 9,
+    "estimatedCarbs": 30,
+    "description": "Súp Cua. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Súp Cua"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Seafood",
+      "Vegetables",
+      "High Protein"
+    ],
+    "seedKey": "canh-chua-ca",
+    "calories": 320,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 30,
+    "estimatedFat": 12,
+    "estimatedCarbs": 24,
+    "description": "Canh Chua Cá. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Canh Chua Cá"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Vegetables"
+    ],
+    "seedKey": "canh-bun",
+    "calories": 420,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 21,
+    "estimatedFat": 12,
+    "estimatedCarbs": 56,
+    "description": "Canh Bún. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Canh Bún"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Chicken",
+      "High Protein"
+    ],
+    "seedKey": "bun-mang-ga",
+    "calories": 480,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 29,
+    "estimatedFat": 14,
+    "estimatedCarbs": 59,
+    "description": "Bún Măng Gà. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Măng Gà"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Chicken",
+      "High Protein"
+    ],
+    "seedKey": "hu-tieu-ga",
+    "calories": 460,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 28,
+    "estimatedFat": 11,
+    "estimatedCarbs": 61,
+    "description": "Hủ Tiếu Gà. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Hủ Tiếu Gà"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "High Protein"
+    ],
+    "seedKey": "bun-thang",
+    "calories": 450,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 26,
+    "estimatedFat": 13,
+    "estimatedCarbs": 58,
+    "description": "Bún Thang. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Thang"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Chicken",
+      "High Protein"
+    ],
+    "seedKey": "mien-ga",
+    "calories": 440,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 29,
+    "estimatedFat": 12,
+    "estimatedCarbs": 54,
+    "description": "Miến Gà. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Miến Gà"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Seafood",
+      "High Protein"
+    ],
+    "seedKey": "mien-luon",
+    "calories": 500,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 29,
+    "estimatedFat": 17,
+    "estimatedCarbs": 58,
+    "description": "Miến Lươn. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Miến Lươn"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup",
+      "Seafood",
+      "High Protein"
+    ],
+    "seedKey": "banh-canh-ca-loc",
+    "calories": 490,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 30,
+    "estimatedFat": 14,
+    "estimatedCarbs": 62,
+    "description": "Bánh Canh Cá Lóc. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Canh Cá Lóc"
+  },
+  {
+    "category": "vietnameseNoodleSoup",
+    "tags": [
+      "Soup"
+    ],
+    "seedKey": "chao-long",
+    "calories": 430,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 24,
+    "estimatedFat": 18,
+    "estimatedCarbs": 42,
+    "description": "Cháo Lòng. A Vietnamese noodle soup served with a savory broth and varied toppings. Recipes and portions vary by vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cháo Lòng"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Grilled",
+      "Vegetables",
+      "High Protein"
+    ],
+    "seedKey": "bun-thit-nuong",
+    "calories": 550,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 32,
+    "estimatedFat": 18,
+    "estimatedCarbs": 64,
+    "description": "Bún Thịt Nướng. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Thịt Nướng"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Grilled",
+      "Vegetables",
+      "High Protein",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "bun-cha",
+    "calories": 620,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 34,
+    "estimatedFat": 24,
+    "estimatedCarbs": 66,
+    "description": "Bún Chả. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Chả"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Beef",
+      "Vegetables",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "mi-xao-bo",
+    "calories": 580,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 31,
+    "estimatedFat": 20,
+    "estimatedCarbs": 68,
+    "description": "Mì Xào Bò. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Mì Xào Bò"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Seafood",
+      "Vegetables",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "mi-xao-hai-san",
+    "calories": 570,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 29,
+    "estimatedFat": 19,
+    "estimatedCarbs": 70,
+    "description": "Mì Xào Hải Sản. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Mì Xào Hải Sản"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Noodles",
+      "High Protein"
+    ],
+    "seedKey": "hu-tieu-kho",
+    "calories": 480,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 26,
+    "estimatedFat": 13,
+    "estimatedCarbs": 64,
+    "description": "Hủ Tiếu Khô. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Hủ Tiếu Khô"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Noodles",
+      "High Carbohydrates"
+    ],
+    "seedKey": "mi-tron",
+    "calories": 500,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 24,
+    "estimatedFat": 16,
+    "estimatedCarbs": 66,
+    "description": "Mì Trộn. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Mì Trộn"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Vegetables"
+    ],
+    "seedKey": "goi-kho-bo",
+    "calories": 380,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 20,
+    "estimatedFat": 17,
+    "estimatedCarbs": 36,
+    "description": "Gỏi Khô Bò. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Gỏi Khô Bò"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Pork",
+      "High Protein",
+      "High Fat",
+      "High Energy"
+    ],
+    "seedKey": "banh-hoi-heo-quay",
+    "calories": 600,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 31,
+    "estimatedFat": 27,
+    "estimatedCarbs": 59,
+    "description": "Bánh Hỏi Heo Quay. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Hỏi Heo Quay"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Vegetables",
+      "High Protein",
+      "High Fat"
+    ],
+    "seedKey": "bun-dau-mam-tom",
+    "calories": 580,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 28,
+    "estimatedFat": 25,
+    "estimatedCarbs": 62,
+    "description": "Bún Đậu Mắm Tôm. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Đậu Mắm Tôm"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Pork",
+      "Vegetables",
+      "High Protein"
+    ],
+    "seedKey": "cao-lau",
+    "calories": 530,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 29,
+    "estimatedFat": 18,
+    "estimatedCarbs": 63,
+    "description": "Cao Lầu. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cao Lầu"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Noodles",
+      "Vegetables",
+      "High Protein"
+    ],
+    "seedKey": "pho-tron",
+    "calories": 480,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 27,
+    "estimatedFat": 14,
+    "estimatedCarbs": 61,
+    "description": "Phở Trộn. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Phở Trộn"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Grilled",
+      "Chicken",
+      "High Protein"
+    ],
+    "seedKey": "bun-ga-nuong",
+    "calories": 530,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 34,
+    "estimatedFat": 16,
+    "estimatedCarbs": 63,
+    "description": "Bún Gà Nướng. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Gà Nướng"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Fried",
+      "Vegetables",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "mi-xao-gion",
+    "calories": 590,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 25,
+    "estimatedFat": 21,
+    "estimatedCarbs": 76,
+    "description": "Mì Xào Giòn. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Mì Xào Giòn"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Chicken",
+      "Vegetables",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "mi-xao-ga",
+    "calories": 540,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 32,
+    "estimatedFat": 16,
+    "estimatedCarbs": 68,
+    "description": "Mì Xào Gà. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Mì Xào Gà"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Vegetables",
+      "High Carbohydrates"
+    ],
+    "seedKey": "bun-xao",
+    "calories": 490,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 22,
+    "estimatedFat": 14,
+    "estimatedCarbs": 69,
+    "description": "Bún Xào. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Xào"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Chicken",
+      "Vegetables",
+      "High Protein"
+    ],
+    "seedKey": "mien-tron-ga",
+    "calories": 470,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 31,
+    "estimatedFat": 13,
+    "estimatedCarbs": 58,
+    "description": "Miến Trộn Gà. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Miến Trộn Gà"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Grilled",
+      "High Protein"
+    ],
+    "seedKey": "banh-hoi-thit-nuong",
+    "calories": 540,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 33,
+    "estimatedFat": 20,
+    "estimatedCarbs": 58,
+    "description": "Bánh Hỏi Thịt Nướng. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Hỏi Thịt Nướng"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Grilled",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "bun-nem-nuong",
+    "calories": 590,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 31,
+    "estimatedFat": 22,
+    "estimatedCarbs": 66,
+    "description": "Bún Nem Nướng. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Nem Nướng"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Beef",
+      "Vegetables",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "bun-thit-xao",
+    "calories": 570,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 32,
+    "estimatedFat": 20,
+    "estimatedCarbs": 65,
+    "description": "Bún Thịt Xào. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Thịt Xào"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Beef",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "mi-tron-bo",
+    "calories": 540,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 31,
+    "estimatedFat": 17,
+    "estimatedCarbs": 67,
+    "description": "Mì Trộn Bò. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Mì Trộn Bò"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Seafood",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "mi-tron-hai-san",
+    "calories": 530,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 28,
+    "estimatedFat": 16,
+    "estimatedCarbs": 68,
+    "description": "Mì Trộn Hải Sản. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Mì Trộn Hải Sản"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Fried",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "bun-cha-gio",
+    "calories": 590,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 26,
+    "estimatedFat": 23,
+    "estimatedCarbs": 69,
+    "description": "Bún Chả Giò. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Chả Giò"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Fried",
+      "Seafood",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "hu-tieu-ap-chao",
+    "calories": 580,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 26,
+    "estimatedFat": 21,
+    "estimatedCarbs": 72,
+    "description": "Hủ Tiếu Áp Chảo. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Hủ Tiếu Áp Chảo"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Vegetables",
+      "Vegetarian",
+      "High Carbohydrates"
+    ],
+    "seedKey": "mi-xao-chay",
+    "calories": 480,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 15,
+    "estimatedFat": 15,
+    "estimatedCarbs": 72,
+    "description": "Mì Xào Chay. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Mì Xào Chay"
+  },
+  {
+    "category": "vietnameseNoodleDry",
+    "tags": [
+      "Beef",
+      "Vegetables",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "bun-bo-nam-bo",
+    "calories": 570,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 31,
+    "estimatedFat": 20,
+    "estimatedCarbs": 66,
+    "description": "Bún Bò Nam Bộ. A Vietnamese dry noodle dish, often served with herbs, sauce, and a protein or vegetable topping.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Bò Nam Bộ"
+  },
+  {
+    "seedKey": "popcorn",
+    "name": "Popcorn",
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Snack",
+      "Light",
+      "Low Fat"
+    ],
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "description": "Popcorn. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "calories": 170,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 4,
+    "estimatedFat": 6,
+    "estimatedCarbs": 25
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Vegetables",
+      "Low Fat"
+    ],
+    "seedKey": "goi-cuon",
+    "calories": 190,
+    "proteinLevel": "medium",
+    "fatLevel": "low",
+    "estimatedProtein": 12,
+    "estimatedFat": 5,
+    "estimatedCarbs": 24,
+    "description": "Gỏi Cuốn. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Gỏi Cuốn"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Bread"
+    ],
+    "seedKey": "banh-mi-thit",
+    "calories": 410,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 18,
+    "estimatedFat": 14,
+    "estimatedCarbs": 52,
+    "description": "Bánh Mì Thịt. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Mì Thịt"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Fried",
+      "Vegetables",
+      "High Fat"
+    ],
+    "seedKey": "banh-xeo",
+    "calories": 500,
+    "proteinLevel": "medium",
+    "fatLevel": "high",
+    "estimatedProtein": 22,
+    "estimatedFat": 25,
+    "estimatedCarbs": 48,
+    "description": "Bánh Xèo. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Xèo"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Fried"
+    ],
+    "seedKey": "cha-gio",
+    "calories": 340,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 14,
+    "estimatedFat": 19,
+    "estimatedCarbs": 28,
+    "description": "Chả Giò. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Chả Giò"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Egg"
+    ],
+    "seedKey": "banh-mi-op-la",
+    "calories": 430,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 20,
+    "estimatedFat": 17,
+    "estimatedCarbs": 50,
+    "description": "Bánh Mì Ốp La. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Mì Ốp La"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Seafood",
+      "Fried"
+    ],
+    "seedKey": "banh-khot",
+    "calories": 360,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 15,
+    "estimatedFat": 18,
+    "estimatedCarbs": 35,
+    "description": "Bánh Khọt. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Khọt"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Grilled"
+    ],
+    "seedKey": "bo-la-lot",
+    "calories": 350,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 24,
+    "estimatedFat": 20,
+    "estimatedCarbs": 18,
+    "description": "Bò Lá Lốt. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bò Lá Lốt"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Grilled",
+      "High Protein"
+    ],
+    "seedKey": "nem-nuong",
+    "calories": 430,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 27,
+    "estimatedFat": 22,
+    "estimatedCarbs": 32,
+    "description": "Nem Nướng. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Nem Nướng"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Spicy"
+    ],
+    "seedKey": "banh-trang-tron",
+    "calories": 360,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 12,
+    "estimatedFat": 14,
+    "estimatedCarbs": 46,
+    "description": "Bánh Tráng Trộn. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Tráng Trộn"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Fried"
+    ],
+    "seedKey": "banh-trang-nuong",
+    "calories": 370,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 14,
+    "estimatedFat": 18,
+    "estimatedCarbs": 37,
+    "description": "Bánh Tráng Nướng. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Tráng Nướng"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Rice"
+    ],
+    "seedKey": "xoi-man",
+    "calories": 440,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 17,
+    "estimatedFat": 16,
+    "estimatedCarbs": 58,
+    "description": "Xôi Mặn. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Xôi Mặn"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Rice",
+      "Chicken",
+      "High Protein"
+    ],
+    "seedKey": "xoi-ga",
+    "calories": 480,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 25,
+    "estimatedFat": 15,
+    "estimatedCarbs": 62,
+    "description": "Xôi Gà. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Xôi Gà"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Pork"
+    ],
+    "seedKey": "banh-bao",
+    "calories": 330,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 13,
+    "estimatedFat": 12,
+    "estimatedCarbs": 42,
+    "description": "Bánh Bao. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Bao"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Beef"
+    ],
+    "seedKey": "pha-lau",
+    "calories": 350,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 23,
+    "estimatedFat": 22,
+    "estimatedCarbs": 15,
+    "description": "Phá Lấu. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Phá Lấu"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Vegetables"
+    ],
+    "seedKey": "bap-xao",
+    "calories": 280,
+    "proteinLevel": "low",
+    "fatLevel": "medium",
+    "estimatedProtein": 8,
+    "estimatedFat": 12,
+    "estimatedCarbs": 35,
+    "description": "Bắp Xào. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bắp Xào"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Fried"
+    ],
+    "seedKey": "ca-vien-chien",
+    "calories": 350,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 14,
+    "estimatedFat": 20,
+    "estimatedCarbs": 28,
+    "description": "Cá Viên Chiên. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cá Viên Chiên"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Pork",
+      "Low Fat"
+    ],
+    "seedKey": "banh-cuon",
+    "calories": 340,
+    "proteinLevel": "medium",
+    "fatLevel": "low",
+    "estimatedProtein": 16,
+    "estimatedFat": 9,
+    "estimatedCarbs": 48,
+    "description": "Bánh Cuốn. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Cuốn"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Seafood",
+      "Low Fat"
+    ],
+    "seedKey": "banh-beo",
+    "calories": 310,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 12,
+    "estimatedFat": 10,
+    "estimatedCarbs": 42,
+    "description": "Bánh Bèo. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Bèo"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Seafood",
+      "Low Fat"
+    ],
+    "seedKey": "banh-bot-loc",
+    "calories": 260,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 10,
+    "estimatedFat": 5,
+    "estimatedCarbs": 45,
+    "description": "Bánh Bột Lọc. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Bột Lọc"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Fried"
+    ],
+    "seedKey": "khoai-lang-chien",
+    "calories": 290,
+    "proteinLevel": "low",
+    "fatLevel": "medium",
+    "estimatedProtein": 4,
+    "estimatedFat": 12,
+    "estimatedCarbs": 42,
+    "description": "Khoai Lang Chiên. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Khoai Lang Chiên"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Sweet",
+      "Low Fat"
+    ],
+    "seedKey": "chuoi-nep-nuong",
+    "calories": 290,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 4,
+    "estimatedFat": 7,
+    "estimatedCarbs": 52,
+    "description": "Chuối Nếp Nướng. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Chuối Nếp Nướng"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Egg"
+    ],
+    "seedKey": "trung-cut-lon-xao-me",
+    "calories": 280,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 15,
+    "estimatedFat": 17,
+    "estimatedCarbs": 18,
+    "description": "Trứng Cút Lộn Xào Me. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Trứng Cút Lộn Xào Me"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Seafood"
+    ],
+    "seedKey": "oc-len-xao-dua",
+    "calories": 340,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 18,
+    "estimatedFat": 21,
+    "estimatedCarbs": 20,
+    "description": "Ốc Len Xào Dừa. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Ốc Len Xào Dừa"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Vegetables"
+    ],
+    "seedKey": "goi-du-du-bo-kho",
+    "calories": 340,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 22,
+    "estimatedFat": 12,
+    "estimatedCarbs": 35,
+    "description": "Gỏi Đu Đủ Bò Khô. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Gỏi Đu Đủ Bò Khô"
+  },
+  {
+    "category": "vietnameseStreetFood",
+    "tags": [
+      "Fried"
+    ],
+    "seedKey": "nem-chua-ran",
+    "calories": 320,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 15,
+    "estimatedFat": 21,
+    "estimatedCarbs": 18,
+    "description": "Nem Chua Rán. A popular Vietnamese street-food snack. Ingredients and portion sizes vary between stalls.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Nem Chua Rán"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Vegetables",
+      "Low Fat",
+      "Vegetarian"
+    ],
+    "seedKey": "tofu-salad",
+    "calories": 260,
+    "proteinLevel": "medium",
+    "fatLevel": "low",
+    "estimatedProtein": 18,
+    "estimatedFat": 9,
+    "estimatedCarbs": 28,
+    "description": "Tofu Salad. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Tofu Salad"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Vegetables",
+      "Vegetarian",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-chay",
+    "calories": 470,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 17,
+    "estimatedFat": 13,
+    "estimatedCarbs": 72,
+    "description": "Cơm Chay. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Chay"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Soup",
+      "Vegetables",
+      "Vegetarian",
+      "Low Fat"
+    ],
+    "seedKey": "pho-chay",
+    "calories": 390,
+    "proteinLevel": "medium",
+    "fatLevel": "low",
+    "estimatedProtein": 16,
+    "estimatedFat": 9,
+    "estimatedCarbs": 61,
+    "description": "Phở Chay. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Phở Chay"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Soup",
+      "Spicy",
+      "Vegetables",
+      "Vegetarian",
+      "High Carbohydrates"
+    ],
+    "seedKey": "bun-hue-chay",
+    "calories": 440,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 18,
+    "estimatedFat": 12,
+    "estimatedCarbs": 65,
+    "description": "Bún Huế Chay. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Huế Chay"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Vegetables",
+      "Vegetarian",
+      "Low Fat"
+    ],
+    "seedKey": "goi-cuon-chay",
+    "calories": 210,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 11,
+    "estimatedFat": 5,
+    "estimatedCarbs": 30,
+    "description": "Gỏi Cuốn Chay. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Gỏi Cuốn Chay"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Vegetables",
+      "Vegetarian"
+    ],
+    "seedKey": "dau-hu-sot-ca",
+    "calories": 280,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 18,
+    "estimatedFat": 13,
+    "estimatedCarbs": 24,
+    "description": "Đậu Hũ Sốt Cà. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Đậu Hũ Sốt Cà"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Vegetables",
+      "Vegetarian",
+      "Low Fat"
+    ],
+    "seedKey": "nam-kho",
+    "calories": 220,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 12,
+    "estimatedFat": 10,
+    "estimatedCarbs": 20,
+    "description": "Nấm Kho. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Nấm Kho"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Vegetables",
+      "Light",
+      "Vegetarian",
+      "Low Fat"
+    ],
+    "seedKey": "rau-cu-luoc",
+    "calories": 110,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 5,
+    "estimatedFat": 2,
+    "estimatedCarbs": 18,
+    "description": "Rau Củ Luộc. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Rau Củ Luộc"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Vegetables",
+      "Vegetarian"
+    ],
+    "seedKey": "bun-dau-hu",
+    "calories": 450,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 20,
+    "estimatedFat": 13,
+    "estimatedCarbs": 64,
+    "description": "Bún Đậu Hũ. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Đậu Hũ"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Rice",
+      "Vegetarian",
+      "Low Fat"
+    ],
+    "seedKey": "com-nam-chay",
+    "calories": 350,
+    "proteinLevel": "medium",
+    "fatLevel": "low",
+    "estimatedProtein": 12,
+    "estimatedFat": 7,
+    "estimatedCarbs": 60,
+    "description": "Cơm Nắm Chay. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Nắm Chay"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Vegetables",
+      "Vegetarian",
+      "High Carbohydrates"
+    ],
+    "seedKey": "com-chay-thap-cam",
+    "calories": 480,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 19,
+    "estimatedFat": 15,
+    "estimatedCarbs": 68,
+    "description": "Cơm Chay Thập Cẩm. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cơm Chay Thập Cẩm"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Soup",
+      "Vegetables",
+      "Vegetarian",
+      "Low Fat"
+    ],
+    "seedKey": "bun-rieu-chay",
+    "calories": 390,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 17,
+    "estimatedFat": 10,
+    "estimatedCarbs": 58,
+    "description": "Bún Riêu Chay. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bún Riêu Chay"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Vegetables",
+      "Vegetarian"
+    ],
+    "seedKey": "mi-quang-chay",
+    "calories": 430,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 18,
+    "estimatedFat": 12,
+    "estimatedCarbs": 62,
+    "description": "Mì Quảng Chay. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Mì Quảng Chay"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Vegetables",
+      "Vegetarian",
+      "Low Fat"
+    ],
+    "seedKey": "banh-mi-chay",
+    "calories": 360,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 15,
+    "estimatedFat": 10,
+    "estimatedCarbs": 52,
+    "description": "Bánh Mì Chay. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Bánh Mì Chay"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Soup",
+      "Vegetables",
+      "Vegetarian",
+      "Low Fat"
+    ],
+    "seedKey": "hu-tieu-chay",
+    "calories": 390,
+    "proteinLevel": "medium",
+    "fatLevel": "low",
+    "estimatedProtein": 16,
+    "estimatedFat": 9,
+    "estimatedCarbs": 61,
+    "description": "Hủ Tiếu Chay. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Hủ Tiếu Chay"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Soup",
+      "Vegetables",
+      "Vegetarian"
+    ],
+    "seedKey": "lau-nam-chay",
+    "calories": 310,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 18,
+    "estimatedFat": 12,
+    "estimatedCarbs": 33,
+    "description": "Lẩu Nấm Chay. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Lẩu Nấm Chay"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Vegetables",
+      "Vegetarian"
+    ],
+    "seedKey": "mi-can-xao",
+    "calories": 370,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 23,
+    "estimatedFat": 14,
+    "estimatedCarbs": 38,
+    "description": "Mì Căn Xào. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Mì Căn Xào"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Vegetables",
+      "Vegetarian"
+    ],
+    "seedKey": "dau-hu-kho-nam",
+    "calories": 280,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 19,
+    "estimatedFat": 13,
+    "estimatedCarbs": 22,
+    "description": "Đậu Hũ Kho Nấm. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Đậu Hũ Kho Nấm"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Vegetables",
+      "Vegetarian",
+      "Low Fat"
+    ],
+    "seedKey": "goi-ngo-sen-chay",
+    "calories": 210,
+    "proteinLevel": "medium",
+    "fatLevel": "low",
+    "estimatedProtein": 12,
+    "estimatedFat": 6,
+    "estimatedCarbs": 27,
+    "description": "Gỏi Ngó Sen Chay. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Gỏi Ngó Sen Chay"
+  },
+  {
+    "category": "vietnameseVegetarian",
+    "tags": [
+      "Soup",
+      "Vegetables",
+      "Vegetarian",
+      "Low Fat"
+    ],
+    "seedKey": "canh-chua-chay",
+    "calories": 200,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 11,
+    "estimatedFat": 6,
+    "estimatedCarbs": 25,
+    "description": "Canh Chua Chay. A plant-forward Vietnamese dish made without meat. Ingredients and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Canh Chua Chay"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Grilled",
+      "Chicken",
+      "High Protein"
+    ],
+    "seedKey": "grilled-chicken-rice",
+    "calories": 510,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 38,
+    "estimatedFat": 15,
+    "estimatedCarbs": 56,
+    "description": "Grilled Chicken Rice. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Grilled Chicken Rice"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Grilled",
+      "Seafood",
+      "High Protein"
+    ],
+    "seedKey": "grilled-fish-rice",
+    "calories": 480,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 36,
+    "estimatedFat": 11,
+    "estimatedCarbs": 58,
+    "description": "Grilled Fish with Rice. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Grilled Fish with Rice"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Vegetables",
+      "Low Fat",
+      "High Protein"
+    ],
+    "seedKey": "chicken-salad",
+    "calories": 300,
+    "proteinLevel": "high",
+    "fatLevel": "low",
+    "estimatedProtein": 34,
+    "estimatedFat": 9,
+    "estimatedCarbs": 20,
+    "description": "Chicken Salad. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Chicken Salad"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Pizza"
+    ],
+    "seedKey": "margherita-pizza",
+    "calories": 300,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 13,
+    "estimatedFat": 12,
+    "estimatedCarbs": 36,
+    "description": "Margherita Pizza. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Margherita Pizza"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Pizza"
+    ],
+    "seedKey": "pepperoni-pizza",
+    "calories": 380,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 16,
+    "estimatedFat": 18,
+    "estimatedCarbs": 38,
+    "description": "Pepperoni Pizza. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Pepperoni Pizza"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Soup",
+      "Noodles",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "ramen",
+    "calories": 540,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 27,
+    "estimatedFat": 18,
+    "estimatedCarbs": 68,
+    "description": "Chicken Ramen. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Chicken Ramen"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Soup",
+      "Seafood",
+      "Spicy",
+      "Low Fat"
+    ],
+    "seedKey": "tom-yum",
+    "calories": 250,
+    "proteinLevel": "medium",
+    "fatLevel": "low",
+    "estimatedProtein": 20,
+    "estimatedFat": 8,
+    "estimatedCarbs": 24,
+    "description": "Tom Yum Soup. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Tom Yum Soup"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Soup",
+      "Light",
+      "Low Fat"
+    ],
+    "seedKey": "miso-soup",
+    "calories": 140,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 8,
+    "estimatedFat": 5,
+    "estimatedCarbs": 15,
+    "description": "Miso Soup. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Miso Soup"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Grilled",
+      "Seafood",
+      "High Protein"
+    ],
+    "seedKey": "grilled-salmon",
+    "calories": 460,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 38,
+    "estimatedFat": 20,
+    "estimatedCarbs": 32,
+    "description": "Grilled Salmon. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Grilled Salmon"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Beef",
+      "Vegetables",
+      "High Protein"
+    ],
+    "seedKey": "beef-stir-fry",
+    "calories": 480,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 35,
+    "estimatedFat": 17,
+    "estimatedCarbs": 48,
+    "description": "Beef and Vegetable Stir-Fry. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Beef and Vegetable Stir-Fry"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Chicken",
+      "Vegetables",
+      "Low Fat",
+      "High Protein"
+    ],
+    "seedKey": "chicken-stir-fry",
+    "calories": 400,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 36,
+    "estimatedFat": 10,
+    "estimatedCarbs": 42,
+    "description": "Chicken and Vegetable Stir-Fry. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Chicken and Vegetable Stir-Fry"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Sweet",
+      "Low Fat"
+    ],
+    "seedKey": "greek-yogurt",
+    "calories": 200,
+    "proteinLevel": "medium",
+    "fatLevel": "low",
+    "estimatedProtein": 18,
+    "estimatedFat": 4,
+    "estimatedCarbs": 22,
+    "description": "Greek Yogurt with Berries. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Greek Yogurt with Berries"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Vegetables"
+    ],
+    "seedKey": "avocado-toast",
+    "calories": 350,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 12,
+    "estimatedFat": 17,
+    "estimatedCarbs": 38,
+    "description": "Avocado Toast. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Avocado Toast"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Seafood",
+      "Rice",
+      "Low Fat"
+    ],
+    "seedKey": "sushi",
+    "calories": 360,
+    "proteinLevel": "medium",
+    "fatLevel": "low",
+    "estimatedProtein": 18,
+    "estimatedFat": 7,
+    "estimatedCarbs": 55,
+    "description": "Sushi. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Sushi"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Seafood",
+      "Low Fat",
+      "High Protein"
+    ],
+    "seedKey": "sashimi",
+    "calories": 210,
+    "proteinLevel": "high",
+    "fatLevel": "low",
+    "estimatedProtein": 30,
+    "estimatedFat": 9,
+    "estimatedCarbs": 2,
+    "description": "Sashimi. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Sashimi"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Soup",
+      "Noodles",
+      "Low Fat",
+      "High Carbohydrates"
+    ],
+    "seedKey": "udon",
+    "calories": 400,
+    "proteinLevel": "medium",
+    "fatLevel": "low",
+    "estimatedProtein": 18,
+    "estimatedFat": 8,
+    "estimatedCarbs": 65,
+    "description": "Udon. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Udon"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Fried",
+      "Seafood"
+    ],
+    "seedKey": "tempura",
+    "calories": 430,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 16,
+    "estimatedFat": 24,
+    "estimatedCarbs": 38,
+    "description": "Tempura. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Tempura"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Rice",
+      "Vegetables",
+      "High Carbohydrates"
+    ],
+    "seedKey": "korean-bibimbap",
+    "calories": 520,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 22,
+    "estimatedFat": 16,
+    "estimatedCarbs": 72,
+    "description": "Korean Bibimbap. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Korean Bibimbap"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Fried",
+      "High Protein",
+      "High Fat"
+    ],
+    "seedKey": "korean-fried-chicken",
+    "calories": 530,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 32,
+    "estimatedFat": 32,
+    "estimatedCarbs": 28,
+    "description": "Korean Fried Chicken. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Korean Fried Chicken"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Soup",
+      "Spicy"
+    ],
+    "seedKey": "kimchi-jjigae",
+    "calories": 290,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 20,
+    "estimatedFat": 15,
+    "estimatedCarbs": 18,
+    "description": "Kimchi Jjigae. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Kimchi Jjigae"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Spicy",
+      "Low Fat",
+      "High Carbohydrates"
+    ],
+    "seedKey": "tteokbokki",
+    "calories": 450,
+    "proteinLevel": "medium",
+    "fatLevel": "low",
+    "estimatedProtein": 12,
+    "estimatedFat": 8,
+    "estimatedCarbs": 82,
+    "description": "Tteokbokki. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Tteokbokki"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Rice",
+      "Vegetables",
+      "Low Fat"
+    ],
+    "seedKey": "kimbap",
+    "calories": 370,
+    "proteinLevel": "medium",
+    "fatLevel": "low",
+    "estimatedProtein": 14,
+    "estimatedFat": 9,
+    "estimatedCarbs": 58,
+    "description": "Kimbap. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Kimbap"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Pasta",
+      "High Protein",
+      "High Carbohydrates"
+    ],
+    "seedKey": "spaghetti-bolognese",
+    "calories": 550,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "estimatedProtein": 26,
+    "estimatedFat": 18,
+    "estimatedCarbs": 72,
+    "description": "Spaghetti Bolognese. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Spaghetti Bolognese"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Pasta",
+      "High Fat",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "carbonara",
+    "calories": 630,
+    "proteinLevel": "medium",
+    "fatLevel": "high",
+    "estimatedProtein": 24,
+    "estimatedFat": 29,
+    "estimatedCarbs": 68,
+    "description": "Carbonara. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Carbonara"
+  },
+  {
+    "category": "international",
+    "tags": [
+      "Grilled",
+      "High Protein",
+      "High Fat"
+    ],
+    "seedKey": "steak",
+    "calories": 410,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 42,
+    "estimatedFat": 27,
+    "estimatedCarbs": 0,
+    "description": "Steak. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "name": "Steak"
+  },
+  {
+    "category": "fastFood",
+    "tags": [
+      "Fried",
+      "Fast Food",
+      "High Protein",
+      "High Fat"
+    ],
+    "seedKey": "jollibee-fried-chicken",
+    "calories": 450,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 28,
+    "estimatedFat": 27,
+    "estimatedCarbs": 24,
+    "description": "Jollibee Fried Chicken. A familiar quick-service favorite. Serving size and nutrition vary by menu and preparation.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Jollibee Fried Chicken"
+  },
+  {
+    "category": "fastFood",
+    "tags": [
+      "Fast Food",
+      "Fried",
+      "High Protein",
+      "High Fat",
+      "High Carbohydrates",
+      "High Energy"
+    ],
+    "seedKey": "burger-fries",
+    "calories": 790,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 32,
+    "estimatedFat": 42,
+    "estimatedCarbs": 70,
+    "description": "Cheeseburger and Fries. A familiar quick-service favorite. Serving size and nutrition vary by menu and preparation.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cheeseburger and Fries"
+  },
+  {
+    "category": "fastFood",
+    "tags": [
+      "Fast Food",
+      "Fried",
+      "High Fat"
+    ],
+    "seedKey": "chicken-nuggets",
+    "calories": 430,
+    "proteinLevel": "medium",
+    "fatLevel": "high",
+    "estimatedProtein": 24,
+    "estimatedFat": 25,
+    "estimatedCarbs": 28,
+    "description": "Chicken Nuggets. A familiar quick-service favorite. Serving size and nutrition vary by menu and preparation.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Chicken Nuggets"
+  },
+  {
+    "category": "fastFood",
+    "tags": [
+      "Fast Food",
+      "Fried"
+    ],
+    "seedKey": "french-fries",
+    "calories": 360,
+    "proteinLevel": "low",
+    "fatLevel": "medium",
+    "estimatedProtein": 4,
+    "estimatedFat": 17,
+    "estimatedCarbs": 48,
+    "description": "French Fries. A familiar quick-service favorite. Serving size and nutrition vary by menu and preparation.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "French Fries"
+  },
+  {
+    "category": "fastFood",
+    "tags": [
+      "Fast Food",
+      "Pasta",
+      "High Carbohydrates"
+    ],
+    "seedKey": "jollibee-spaghetti",
+    "calories": 480,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 18,
+    "estimatedFat": 16,
+    "estimatedCarbs": 65,
+    "description": "Jollibee Spaghetti. A familiar quick-service favorite. Serving size and nutrition vary by menu and preparation.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Jollibee Spaghetti"
+  },
+  {
+    "category": "fastFood",
+    "tags": [
+      "Fast Food",
+      "Fried",
+      "High Protein",
+      "High Fat"
+    ],
+    "seedKey": "kfc-fried-chicken",
+    "calories": 450,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 30,
+    "estimatedFat": 29,
+    "estimatedCarbs": 18,
+    "description": "KFC Fried Chicken. A familiar quick-service favorite. Serving size and nutrition vary by menu and preparation.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "KFC Fried Chicken"
+  },
+  {
+    "category": "fastFood",
+    "tags": [
+      "Fast Food",
+      "High Protein",
+      "High Fat"
+    ],
+    "seedKey": "mcdonald-s-burger",
+    "calories": 560,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 25,
+    "estimatedFat": 31,
+    "estimatedCarbs": 46,
+    "description": "McDonald's Burger. A familiar quick-service favorite. Serving size and nutrition vary by menu and preparation.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "McDonald's Burger"
+  },
+  {
+    "category": "fastFood",
+    "tags": [
+      "Fast Food",
+      "Fried"
+    ],
+    "seedKey": "mcdonald-s-fries",
+    "calories": 360,
+    "proteinLevel": "low",
+    "fatLevel": "medium",
+    "estimatedProtein": 5,
+    "estimatedFat": 17,
+    "estimatedCarbs": 48,
+    "description": "McDonald's Fries. A familiar quick-service favorite. Serving size and nutrition vary by menu and preparation.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "McDonald's Fries"
+  },
+  {
+    "category": "fastFood",
+    "tags": [
+      "Fast Food",
+      "High Fat"
+    ],
+    "seedKey": "lotteria-burger",
+    "calories": 520,
+    "proteinLevel": "medium",
+    "fatLevel": "high",
+    "estimatedProtein": 24,
+    "estimatedFat": 28,
+    "estimatedCarbs": 44,
+    "description": "Lotteria Burger. A familiar quick-service favorite. Serving size and nutrition vary by menu and preparation.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Lotteria Burger"
+  },
+  {
+    "category": "fastFood",
+    "tags": [
+      "Fast Food",
+      "Fried",
+      "High Protein",
+      "High Fat",
+      "High Energy"
+    ],
+    "seedKey": "texas-chicken-meal",
+    "calories": 650,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 33,
+    "estimatedFat": 34,
+    "estimatedCarbs": 52,
+    "description": "Texas Chicken Meal. A familiar quick-service favorite. Serving size and nutrition vary by menu and preparation.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Texas Chicken Meal"
+  },
+  {
+    "category": "fastFood",
+    "tags": [
+      "Fast Food",
+      "Fried",
+      "High Protein",
+      "High Fat"
+    ],
+    "seedKey": "popeyes-chicken",
+    "calories": 530,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "estimatedProtein": 31,
+    "estimatedFat": 33,
+    "estimatedCarbs": 28,
+    "description": "Popeyes Chicken. A familiar quick-service favorite. Serving size and nutrition vary by menu and preparation.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Popeyes Chicken"
+  },
+  {
+    "category": "fastFood",
+    "tags": [
+      "Fast Food",
+      "Pizza"
+    ],
+    "seedKey": "pizza-hut-pepperoni-pizza",
+    "calories": 470,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 19,
+    "estimatedFat": 20,
+    "estimatedCarbs": 54,
+    "description": "Pizza Hut Pepperoni Pizza. A familiar quick-service favorite. Serving size and nutrition vary by menu and preparation.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Pizza Hut Pepperoni Pizza"
+  },
+  {
+    "category": "fastFood",
+    "tags": [
+      "Fast Food",
+      "Pizza"
+    ],
+    "seedKey": "domino-s-cheese-pizza",
+    "calories": 450,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 18,
+    "estimatedFat": 17,
+    "estimatedCarbs": 57,
+    "description": "Domino's Cheese Pizza. A familiar quick-service favorite. Serving size and nutrition vary by menu and preparation.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Domino's Cheese Pizza"
+  },
+  {
+    "category": "fastFood",
+    "tags": [
+      "Fast Food",
+      "Chicken",
+      "High Protein",
+      "Low Fat"
+    ],
+    "seedKey": "subway-chicken-sandwich",
+    "calories": 380,
+    "proteinLevel": "high",
+    "fatLevel": "low",
+    "estimatedProtein": 27,
+    "estimatedFat": 9,
+    "estimatedCarbs": 49,
+    "description": "Subway Chicken Sandwich. A familiar quick-service favorite. Serving size and nutrition vary by menu and preparation.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Subway Chicken Sandwich"
+  },
+  {
+    "category": "fastFood",
+    "tags": [
+      "Fast Food"
+    ],
+    "seedKey": "taco-bell-soft-taco",
+    "calories": 260,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "estimatedProtein": 13,
+    "estimatedFat": 12,
+    "estimatedCarbs": 24,
+    "description": "Taco Bell Soft Taco. A familiar quick-service favorite. Serving size and nutrition vary by menu and preparation.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Taco Bell Soft Taco"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Fruit",
+      "Low Fat"
+    ],
+    "seedKey": "fresh-fruit",
+    "calories": 190,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 3,
+    "estimatedFat": 1,
+    "estimatedCarbs": 42,
+    "description": "Fresh Fruit Bowl. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Fresh Fruit Bowl"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Sweet",
+      "Low Fat"
+    ],
+    "seedKey": "milk-tea",
+    "calories": 330,
+    "proteinLevel": "low",
+    "fatLevel": "medium",
+    "estimatedProtein": 3,
+    "estimatedFat": 10,
+    "estimatedCarbs": 58,
+    "description": "Milk Tea. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Milk Tea"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Sweet",
+      "Low Fat"
+    ],
+    "seedKey": "matcha-latte",
+    "calories": 250,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 8,
+    "estimatedFat": 9,
+    "estimatedCarbs": 34,
+    "description": "Matcha Latte. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Matcha Latte"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Sweet",
+      "Low Fat"
+    ],
+    "seedKey": "iced-coffee",
+    "calories": 180,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 4,
+    "estimatedFat": 5,
+    "estimatedCarbs": 30,
+    "description": "Vietnamese Iced Coffee. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Vietnamese Iced Coffee"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Fruit",
+      "Low Fat"
+    ],
+    "seedKey": "smoothie",
+    "calories": 280,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 5,
+    "estimatedFat": 3,
+    "estimatedCarbs": 58,
+    "description": "Fruit Smoothie. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Fruit Smoothie"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Sweet",
+      "Low Fat"
+    ],
+    "seedKey": "soda",
+    "calories": 160,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 0,
+    "estimatedFat": 0,
+    "estimatedCarbs": 39,
+    "description": "Soft Drink. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Soft Drink"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Fruit",
+      "Low Fat"
+    ],
+    "seedKey": "fresh-orange-juice",
+    "calories": 110,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 2,
+    "estimatedFat": 0,
+    "estimatedCarbs": 26,
+    "description": "Fresh Orange Juice. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Fresh Orange Juice"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Fruit",
+      "Light",
+      "Low Fat"
+    ],
+    "seedKey": "coconut-water",
+    "calories": 50,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 1,
+    "estimatedFat": 0,
+    "estimatedCarbs": 12,
+    "description": "Coconut Water. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Coconut Water"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Sweet",
+      "Low Fat"
+    ],
+    "seedKey": "sugarcane-juice",
+    "calories": 150,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 0,
+    "estimatedFat": 0,
+    "estimatedCarbs": 38,
+    "description": "Sugarcane Juice. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Sugarcane Juice"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Sweet",
+      "Low Fat"
+    ],
+    "seedKey": "yogurt-drink",
+    "calories": 190,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 6,
+    "estimatedFat": 4,
+    "estimatedCarbs": 32,
+    "description": "Yogurt Drink. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Yogurt Drink"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Sweet",
+      "Low Fat"
+    ],
+    "seedKey": "flan",
+    "calories": 230,
+    "proteinLevel": "low",
+    "fatLevel": "medium",
+    "estimatedProtein": 7,
+    "estimatedFat": 10,
+    "estimatedCarbs": 28,
+    "description": "Flan. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Flan"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Sweet",
+      "Low Fat"
+    ],
+    "seedKey": "che-ba-mau",
+    "calories": 330,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 5,
+    "estimatedFat": 9,
+    "estimatedCarbs": 58,
+    "description": "Chè Ba Màu. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Chè Ba Màu"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Sweet",
+      "Rice",
+      "High Carbohydrates"
+    ],
+    "seedKey": "mango-sticky-rice",
+    "calories": 480,
+    "proteinLevel": "low",
+    "fatLevel": "medium",
+    "estimatedProtein": 6,
+    "estimatedFat": 12,
+    "estimatedCarbs": 86,
+    "description": "Mango Sticky Rice. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Mango Sticky Rice"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Sweet"
+    ],
+    "seedKey": "ice-cream",
+    "calories": 290,
+    "proteinLevel": "low",
+    "fatLevel": "medium",
+    "estimatedProtein": 5,
+    "estimatedFat": 16,
+    "estimatedCarbs": 32,
+    "description": "Ice Cream. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Ice Cream"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Sweet",
+      "High Fat"
+    ],
+    "seedKey": "cheesecake",
+    "calories": 420,
+    "proteinLevel": "low",
+    "fatLevel": "high",
+    "estimatedProtein": 7,
+    "estimatedFat": 27,
+    "estimatedCarbs": 36,
+    "description": "Cheesecake. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Cheesecake"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Sweet",
+      "Low Fat"
+    ],
+    "seedKey": "mochi",
+    "calories": 200,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 4,
+    "estimatedFat": 3,
+    "estimatedCarbs": 38,
+    "description": "Mochi. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Mochi"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Sweet",
+      "Low Fat"
+    ],
+    "seedKey": "vietnamese-yogurt",
+    "calories": 140,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 5,
+    "estimatedFat": 4,
+    "estimatedCarbs": 20,
+    "description": "Vietnamese Yogurt. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Vietnamese Yogurt"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Sweet",
+      "Fruit"
+    ],
+    "seedKey": "avocado-smoothie",
+    "calories": 320,
+    "proteinLevel": "low",
+    "fatLevel": "medium",
+    "estimatedProtein": 5,
+    "estimatedFat": 13,
+    "estimatedCarbs": 46,
+    "description": "Avocado Smoothie. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Avocado Smoothie"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Sweet"
+    ],
+    "seedKey": "salted-coffee",
+    "calories": 260,
+    "proteinLevel": "low",
+    "fatLevel": "medium",
+    "estimatedProtein": 5,
+    "estimatedFat": 12,
+    "estimatedCarbs": 32,
+    "description": "Salted Coffee. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Salted Coffee"
+  },
+  {
+    "category": "drinksDesserts",
+    "tags": [
+      "Sweet",
+      "Low Fat"
+    ],
+    "seedKey": "lemon-tea",
+    "calories": 140,
+    "proteinLevel": "low",
+    "fatLevel": "low",
+    "estimatedProtein": 0,
+    "estimatedFat": 0,
+    "estimatedCarbs": 34,
+    "description": "Lemon Tea. A popular drink or sweet treat. Serving size and added sugar vary by recipe and vendor.",
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "name": "Lemon Tea"
+  },
+  {
+    "seedKey": "fish-and-chips",
+    "name": "Fish and Chips",
+    "category": "international",
+    "description": "Fish and Chips. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "calories": 610,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "tags": [
+      "Seafood",
+      "Fried",
+      "High Protein",
+      "High Fat",
+      "High Energy"
+    ],
+    "estimatedProtein": 28,
+    "estimatedFat": 30,
+    "estimatedCarbs": 58,
+    "priceLevel": "PRICE_LEVEL_MODERATE"
+  },
+  {
+    "seedKey": "chicken-curry",
+    "name": "Chicken Curry",
+    "category": "international",
+    "description": "Chicken Curry. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "calories": 500,
+    "proteinLevel": "high",
+    "fatLevel": "medium",
+    "tags": [
+      "Chicken",
+      "Spicy",
+      "High Protein"
+    ],
+    "estimatedProtein": 31,
+    "estimatedFat": 19,
+    "estimatedCarbs": 52,
+    "priceLevel": "PRICE_LEVEL_MODERATE"
+  },
+  {
+    "seedKey": "pad-thai",
+    "name": "Pad Thai",
+    "category": "international",
+    "description": "Pad Thai. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "calories": 570,
+    "proteinLevel": "medium",
+    "fatLevel": "medium",
+    "tags": [
+      "Noodles",
+      "Seafood",
+      "High Carbohydrates"
+    ],
+    "estimatedProtein": 23,
+    "estimatedFat": 18,
+    "estimatedCarbs": 79,
+    "priceLevel": "PRICE_LEVEL_MODERATE"
+  },
+  {
+    "seedKey": "indian-butter-chicken",
+    "name": "Indian Butter Chicken",
+    "category": "international",
+    "description": "Indian Butter Chicken. An international-style meal commonly available in Ho Chi Minh City. Recipes and portions vary by restaurant.",
+    "calories": 480,
+    "proteinLevel": "high",
+    "fatLevel": "high",
+    "tags": [
+      "Chicken",
+      "Spicy",
+      "High Protein",
+      "High Fat"
+    ],
+    "estimatedProtein": 34,
+    "estimatedFat": 28,
+    "estimatedCarbs": 24,
+    "priceLevel": "PRICE_LEVEL_MODERATE"
+  }
+]

@@ -5,13 +5,30 @@ import SwiftUI
 @MainActor
 struct PlaceDetailView: View {
     let place: PlaceDTO
+    let recommendation: FoodRecommendation?
+    let nutritionViewModel: NutritionViewModel?
 
     @Environment(\.modelContext) private var modelContext
     @Query private var savedPlaces: [SavedPlace]
+    @Query private var profiles: [UserProfile]
+    @Query private var dailyLogs: [DailyLog]
     @State private var notes = ""
     @State private var hasLoadedNotes = false
     @State private var errorMessage: String?
     @State private var isShowingError = false
+    @State private var mealTime = MealTime.suggested()
+    @State private var didJustConfirmRecommendation = false
+    @State private var isSavingRecommendation = false
+
+    init(
+        place: PlaceDTO,
+        recommendation: FoodRecommendation? = nil,
+        nutritionViewModel: NutritionViewModel? = nil
+    ) {
+        self.place = place
+        self.recommendation = recommendation
+        self.nutritionViewModel = nutritionViewModel
+    }
 
     private var savedPlace: SavedPlace? {
         savedPlaces.first { $0.placeID == place.id }
@@ -20,6 +37,7 @@ struct PlaceDetailView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 22) {
+                photoSection
                 titleSection
                 informationSection
                 notesSection
@@ -40,6 +58,47 @@ struct PlaceDetailView: View {
             Button("OK", role: .cancel) { }
         } message: {
             Text(errorMessage ?? "Please try again.")
+        }
+    }
+
+    @ViewBuilder
+    private var photoSection: some View {
+        if let resourceName = place.photoResourceName,
+           let photoURL = GoogleMapsURLBuilder.photoMediaURL(for: resourceName) {
+            VStack(alignment: .leading, spacing: 6) {
+                AsyncImage(url: photoURL) { phase in
+                    switch phase {
+                    case .empty:
+                        ProgressView()
+                            .frame(maxWidth: .infinity, minHeight: 190)
+                    case let .success(image):
+                        image
+                            .resizable()
+                            .scaledToFill()
+                            .frame(maxWidth: .infinity, minHeight: 190, maxHeight: 230)
+                            .clipped()
+                    case .failure:
+                        Label("Restaurant photo unavailable", systemImage: "photo")
+                            .foregroundStyle(.secondary)
+                            .frame(maxWidth: .infinity, minHeight: 190)
+                    @unknown default:
+                        EmptyView()
+                    }
+                }
+                .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+
+                if let attribution = place.photoAttribution, !attribution.isEmpty {
+                    if let attributionURI = place.photoAttributionURI,
+                       let attributionURL = URL(string: attributionURI), attributionURL.scheme == "https" {
+                        Link("Photo: \(attribution)", destination: attributionURL)
+                            .font(.caption2)
+                    } else {
+                        Text("Photo: \(attribution)")
+                            .font(.caption2)
+                            .foregroundStyle(.secondary)
+                    }
+                }
+            }
         }
     }
 
@@ -100,6 +159,17 @@ struct PlaceDetailView: View {
                 Label("Last visited \(lastVisitedAt.formatted(date: .abbreviated, time: .omitted))", systemImage: "checkmark.circle")
                     .foregroundStyle(.secondary)
             }
+            if let openingHours = place.openingHours, !openingHours.isEmpty {
+                DisclosureGroup("Opening hours") {
+                    ForEach(openingHours, id: \.self) { line in
+                        Text(line)
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                    }
+                    .padding(.vertical, 2)
+                }
+            }
         }
         .font(.subheadline)
         .padding(18)
@@ -156,8 +226,44 @@ struct PlaceDetailView: View {
                 .controlSize(.large)
             }
 
+            if recommendation != nil, profile != nil, nutritionViewModel != nil {
+                Picker("Meal time", selection: $mealTime) {
+                    ForEach(MealTime.allCases) { time in
+                        Text(time.title).tag(time)
+                    }
+                }
+                .pickerStyle(.menu)
+
+                Button(action: confirmRecommendation) {
+                    Label(isRecommendationConfirmed ? "Meal confirmed" : "Confirm This Meal", systemImage: isRecommendationConfirmed ? "checkmark.circle.fill" : "plus.circle.fill")
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 4)
+                }
+                .buttonStyle(.borderedProminent)
+                .controlSize(.large)
+                .disabled(isRecommendationConfirmed || isSavingRecommendation)
+
+                if isRecommendationConfirmed {
+                    Text("This meal is in your daily nutrition log.")
+                        .font(.caption)
+                        .foregroundStyle(.green)
+                }
+            }
+
+            if place.isSamplePlace {
+                Label("Sample place · verified map links unavailable", systemImage: "info.circle")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+            } else {
+                GoogleMapsLinkButton(place: place, destination: .place)
+                    .controlSize(.large)
+                GoogleMapsLinkButton(place: place, destination: .directions)
+                    .controlSize(.large)
+            }
+
             Button(action: openDirections) {
-                Label("Get directions", systemImage: "arrow.triangle.turn.up.right.diamond")
+                Label("Directions in Apple Maps", systemImage: "apple.logo")
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 4)
             }
@@ -206,5 +312,32 @@ struct PlaceDetailView: View {
         let mapItem = MKMapItem(placemark: MKPlacemark(coordinate: place.coordinate))
         mapItem.name = place.name
         mapItem.openInMaps()
+    }
+
+    private var profile: UserProfile? {
+        profiles.first(where: \.hasValidMeasurements)
+    }
+
+    private var isRecommendationConfirmed: Bool {
+        guard let recommendation else { return false }
+        return didJustConfirmRecommendation || dailyLogs.contains { $0.confirmationID == recommendation.id }
+    }
+
+    private func confirmRecommendation() {
+        guard let recommendation, let profile, let nutritionViewModel, !isSavingRecommendation else { return }
+        isSavingRecommendation = true
+        defer { isSavingRecommendation = false }
+        do {
+            try nutritionViewModel.confirmMeal(
+                recommendation,
+                profile: profile,
+                mealTime: mealTime,
+                in: modelContext
+            )
+            didJustConfirmRecommendation = true
+        } catch {
+            errorMessage = error.localizedDescription
+            isShowingError = true
+        }
     }
 }

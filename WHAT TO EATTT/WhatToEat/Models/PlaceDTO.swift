@@ -13,6 +13,17 @@ struct PlaceDTO: Codable, Hashable, Identifiable, Sendable {
     let isOpenNow: Bool?
     var distanceKm: Double
     var serves: [String]? = nil
+    var openingHours: [String]? = nil
+    var googleMapsURI: String? = nil
+    var photoResourceName: String? = nil
+    var photoAttribution: String? = nil
+    var photoAttributionURI: String? = nil
+
+    var placeID: String { id }
+    var restaurantName: String { name }
+    var formattedAddress: String { address }
+    var userRatingCount: Int? { ratingCount }
+    var isSamplePlace: Bool { id.hasPrefix("mock-") }
 
     var coordinate: CLLocationCoordinate2D {
         CLLocationCoordinate2D(latitude: latitude, longitude: longitude)

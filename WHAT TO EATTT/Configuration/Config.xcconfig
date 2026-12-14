@@ -1,0 +1,5 @@
+// Local API keys belong in Configuration/Secrets.xcconfig (ignored by Git).
+GOOGLE_PLACES_API_KEY =
+GEMINI_API_KEY =
+GEMINI_MODEL = gemini-flash-latest
+#include? "Secrets.xcconfig"

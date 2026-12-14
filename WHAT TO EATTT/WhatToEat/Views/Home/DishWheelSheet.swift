@@ -3,16 +3,23 @@ import SwiftUI
 @MainActor
 struct DishWheelSheet: View {
     let foodType: FoodType
-    let onChoose: (String) -> Void
+    let onSpinAgain: () -> FoodRecommendation?
+    let onChoose: (UUID) -> Void
 
     @Environment(\.dismiss) private var dismiss
-    @State private var selectedDish: String
+    @State private var recommendation: FoodRecommendation
     @State private var rotation = 0.0
 
-    init(foodType: FoodType, onChoose: @escaping (String) -> Void) {
+    init(
+        foodType: FoodType,
+        recommendation: FoodRecommendation,
+        onSpinAgain: @escaping () -> FoodRecommendation?,
+        onChoose: @escaping (UUID) -> Void
+    ) {
         self.foodType = foodType
+        self.onSpinAgain = onSpinAgain
         self.onChoose = onChoose
-        _selectedDish = State(initialValue: foodType.keywords.randomElement() ?? "pho")
+        _recommendation = State(initialValue: recommendation)
     }
 
     var body: some View {
@@ -37,7 +44,7 @@ struct DishWheelSheet: View {
                 VStack(spacing: 8) {
                     Image(systemName: "fork.knife")
                         .font(.title2.weight(.semibold))
-                    Text(selectedDish.capitalized)
+                    Text(recommendation.food.name)
                         .font(.title3.weight(.bold))
                         .multilineTextAlignment(.center)
                         .lineLimit(2)
@@ -48,7 +55,13 @@ struct DishWheelSheet: View {
                 .contentTransition(.numericText())
             }
             .accessibilityElement(children: .combine)
-            .accessibilityLabel("Selected dish: \(selectedDish)")
+            .accessibilityLabel("Recommended dish: \(recommendation.food.name)")
+
+            Text(recommendation.nutritionSummary)
+                .font(.caption)
+                .foregroundStyle(.secondary)
+                .multilineTextAlignment(.center)
+                .lineLimit(2)
 
             HStack(spacing: 12) {
                 Button(action: spinAgain) {
@@ -59,7 +72,7 @@ struct DishWheelSheet: View {
                 .controlSize(.large)
 
                 Button {
-                    onChoose(selectedDish)
+                    onChoose(recommendation.id)
                     dismiss()
                 } label: {
                     Text("Find places")
@@ -75,10 +88,10 @@ struct DishWheelSheet: View {
     }
 
     private func spinAgain() {
-        let nextDish = foodType.keywords.randomElement() ?? "pho"
+        guard let nextRecommendation = onSpinAgain() else { return }
         withAnimation(.spring(response: 0.65, dampingFraction: 0.7)) {
             rotation += 540 + Double.random(in: 0...360)
-            selectedDish = nextDish
+            recommendation = nextRecommendation
         }
     }
 }

@@ -18,9 +18,10 @@ struct SavedPlacesView: View {
                 } else {
                     List {
                         ForEach(savedPlaces, id: \.placeID) { savedPlace in
-                            NavigationLink(value: savedPlace.placeDTO) {
+                            HStack(spacing: 4) {
+                                NavigationLink(value: savedPlace.placeDTO) {
                                 VStack(alignment: .leading, spacing: 8) {
-                                    PlaceRowCard(place: savedPlace.placeDTO)
+                                    PlaceRowCard(place: savedPlace.placeDTO, showsGoogleMapsButton: false)
                                     if !savedPlace.notes.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
                                         Label(savedPlace.notes, systemImage: "note.text")
                                             .font(.caption)
@@ -36,6 +37,10 @@ struct SavedPlacesView: View {
                                     }
                                 }
                                 .padding(.vertical, 5)
+                            }
+                                if !savedPlace.placeDTO.isSamplePlace {
+                                    GoogleMapsLinkButton(place: savedPlace.placeDTO, destination: .place, iconOnly: true)
+                                }
                             }
                             .listRowInsets(EdgeInsets(top: 5, leading: 16, bottom: 5, trailing: 16))
                             .listRowSeparator(.hidden)

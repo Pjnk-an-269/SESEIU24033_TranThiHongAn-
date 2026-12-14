@@ -1,9 +1,40 @@
 import SwiftUI
 
+@MainActor
 struct PlaceRowCard: View {
     let place: PlaceDTO
+    var onSelect: (() -> Void)? = nil
+    var showsGoogleMapsButton = true
+    var isSelected = false
 
     var body: some View {
+        HStack(spacing: 4) {
+            if let onSelect {
+                Button(action: onSelect) {
+                    placeContent
+                        .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+            } else {
+                placeContent
+            }
+
+            if showsGoogleMapsButton && !place.isSamplePlace {
+                GoogleMapsLinkButton(place: place, destination: .place, iconOnly: true)
+                    .buttonStyle(.plain)
+                    .padding(.trailing, 4)
+            }
+        }
+        .padding(.vertical, 6)
+        .background(Color(uiColor: .secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .overlay {
+            RoundedRectangle(cornerRadius: 16, style: .continuous)
+                .stroke(isSelected ? Color.orange : .clear, lineWidth: 2)
+        }
+        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+    }
+
+    private var placeContent: some View {
         VStack(alignment: .leading, spacing: 8) {
             HStack(alignment: .firstTextBaseline, spacing: 8) {
                 Text(place.name)
@@ -26,7 +57,7 @@ struct PlaceRowCard: View {
                 if let rating = place.rating {
                     Label(String(format: "%.1f", rating), systemImage: "star.fill")
                         .foregroundStyle(.orange)
-                    if let count = place.ratingCount {
+                    if let count = place.userRatingCount {
                         Text("(\(count))")
                             .foregroundStyle(.secondary)
                             .padding(.leading, -10)
@@ -49,9 +80,8 @@ struct PlaceRowCard: View {
             }
             .font(.caption)
         }
-        .padding(14)
+        .padding(.leading, 14)
+        .padding(.vertical, 8)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color(uiColor: .secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
-        .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
     }
 }

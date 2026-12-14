@@ -5,72 +5,129 @@ import Observation
 @MainActor
 @Observable
 final class LocationManager: NSObject, @preconcurrency CLLocationManagerDelegate {
-    static let shared = LocationManager()
+    enum Source: Equatable {
+        case currentLocation
+        case manual(String)
+        case demo
+    }
 
+    static let shared = LocationManager()
     static let fallbackCoordinate = CLLocationCoordinate2D(latitude: 10.8700, longitude: 106.8030)
 
-    private(set) var coordinate = LocationManager.fallbackCoordinate
-    private(set) var isUsingFallback = true
+    private(set) var coordinate: CLLocationCoordinate2D?
+    private(set) var source: Source?
     private(set) var authorizationStatus: CLAuthorizationStatus = .notDetermined
-    private(set) var statusMessage = "Using the default area near Thu Duc City."
+    private(set) var locationRevision = 0
+    private(set) var statusMessage = "Requesting permission to find nearby restaurants…"
+
+    var isUsingFallback: Bool { source == .demo }
+    var hasUsableLocation: Bool { coordinate != nil }
+    var displayLocationName: String? {
+        switch source {
+        case .currentLocation: "Current location"
+        case let .manual(name): name
+        case .demo: "Demo Location – Ho Chi Minh City"
+        case nil: nil
+        }
+    }
 
     @ObservationIgnored private let manager: CLLocationManager
+    @ObservationIgnored private var hasManualOverride = false
 
-    private override init() {
+    override init() {
         manager = CLLocationManager()
         super.init()
         manager.delegate = self
+        manager.desiredAccuracy = kCLLocationAccuracyBest
+        manager.distanceFilter = kCLDistanceFilterNone
         authorizationStatus = manager.authorizationStatus
-
-        #if targetEnvironment(simulator)
-        useFallback(message: "Using the default area near Thu Duc City in Simulator.")
-        #else
         requestPermissionIfNeeded()
-        #endif
     }
 
     func requestPermissionIfNeeded() {
         switch manager.authorizationStatus {
         case .notDetermined:
+            statusMessage = "Allow location access to find nearby restaurants."
             manager.requestWhenInUseAuthorization()
         case .authorizedAlways, .authorizedWhenInUse:
+            hasManualOverride = false
+            statusMessage = "Getting your current location…"
+            manager.startUpdatingLocation()
             manager.requestLocation()
-        case .denied, .restricted:
-            useFallback(message: "Location is unavailable. Showing places near Thu Duc City.")
+        case .denied:
+            statusMessage = "Location access is off. Choose a search location below."
+        case .restricted:
+            statusMessage = "Location access is restricted. Choose a search location below."
         @unknown default:
-            useFallback(message: "Showing places near Thu Duc City.")
+            statusMessage = "Choose a search location to find restaurants."
         }
+    }
+
+    func selectManualLocation(_ coordinate: CLLocationCoordinate2D, name: String) {
+        guard CLLocationCoordinate2DIsValid(coordinate) else { return }
+        hasManualOverride = true
+        self.coordinate = coordinate
+        source = .manual(name)
+        statusMessage = "Searching near \(name)."
+        locationRevision += 1
+    }
+
+    func useDemoLocation() {
+        hasManualOverride = true
+        coordinate = Self.fallbackCoordinate
+        source = .demo
+        statusMessage = "Demo Location – Ho Chi Minh City (not your GPS location)."
+        locationRevision += 1
+    }
+
+    func prepareForCurrentLocationSearch() {
+        hasManualOverride = false
+        if source == .demo || source?.isManual == true {
+            coordinate = nil
+            source = nil
+            locationRevision += 1
+        }
+        requestPermissionIfNeeded()
     }
 
     func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
         authorizationStatus = manager.authorizationStatus
-        switch manager.authorizationStatus {
-        case .authorizedAlways, .authorizedWhenInUse:
-            manager.requestLocation()
-        case .denied, .restricted:
-            useFallback(message: "Location is unavailable. Showing places near Thu Duc City.")
-        case .notDetermined:
-            break
-        @unknown default:
-            useFallback(message: "Showing places near Thu Duc City.")
-        }
+        requestPermissionIfNeeded()
     }
 
     func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
-        guard let location = locations.last,
-              CLLocationCoordinate2DIsValid(location.coordinate) else { return }
+        guard !hasManualOverride,
+              let location = locations.last(where: {
+                  CLLocationCoordinate2DIsValid($0.coordinate) &&
+                  $0.horizontalAccuracy >= 0 &&
+                  abs($0.timestamp.timeIntervalSinceNow) < 300
+              }) else { return }
+        let shouldRefreshSearch: Bool
+        if let coordinate, source == .currentLocation {
+            let previous = CLLocation(latitude: coordinate.latitude, longitude: coordinate.longitude)
+            shouldRefreshSearch = previous.distance(from: location) >= 100
+        } else {
+            shouldRefreshSearch = true
+        }
         coordinate = location.coordinate
-        isUsingFallback = false
+        source = .currentLocation
         statusMessage = "Using your current location."
+        if shouldRefreshSearch { locationRevision += 1 }
     }
 
     func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) {
-        useFallback(message: "Couldn't determine your location. Showing places near Thu Duc City.")
+        guard coordinate == nil else { return }
+        if let error = error as? CLError, error.code == .denied {
+            statusMessage = "Location access is unavailable. Choose a search location below."
+        } else {
+            statusMessage = "Couldn't determine your location. Retry or choose a search location below."
+        }
     }
+}
 
-    private func useFallback(message: String) {
-        coordinate = Self.fallbackCoordinate
-        isUsingFallback = true
-        statusMessage = message
+private extension LocationManager.Source {
+    var isManual: Bool {
+        if case .manual = self { return true }
+        return false
     }
 }

@@ -58,7 +58,7 @@ enum FoodType: String, CaseIterable, Identifiable, Codable {
 struct FoodFilter: Hashable {
     var budget: BudgetRange = .moderate
     var foodType: FoodType = .all
-    var radiusKm: Double = 3
+    var radiusKm: Double = 5
     var openNow = false
 
     var priceLevels: [String] { budget.priceLevels }
@@ -74,7 +74,7 @@ struct FoodSearchRequest: Hashable, Identifiable {
 
     var textQuery: String {
         if let dish, !dish.isEmpty {
-            return "restaurants serving \(dish)"
+            return "restaurants serving \(dish) near me"
         }
         return filter.foodType.searchDescription
     }
